@@ -1,6 +1,6 @@
 # w1zlly
 
-Indie developer & founder of **W1Z STUDIO** — building zero-dependency CLI tools for AI coding agents, desktop software, and **DevLingo**.
+Indie developer building zero-dependency CLI tools for AI coding agents and clean, practical software.
 
 ---
 
@@ -11,11 +11,6 @@ Indie developer & founder of **W1Z STUDIO** — building zero-dependency CLI too
 | [ctx-slim](https://github.com/w1zlly/ctx-slim) | Zero-dependency CLI that compresses noisy terminal output (build logs, test runs, `git diff`) for AI coding agents. | JavaScript · MIT |
 | [llm-cost-watch](https://github.com/w1zlly/llm-cost-watch) | Fast, privacy-first CLI cost and token tracker for LLM API usage and local JSON/JSONL agent session logs. | JavaScript · MIT |
 | [unicode-smallcaps-cli](https://github.com/w1zlly/unicode-smallcaps-cli) | Zero-dependency ESM library and CLI for converting Latin & Cyrillic text to Unicode small caps with Minecraft formatting preservation. | JavaScript · MIT |
-
-## Active Projects
-
-- **W1Z STUDIO** — Windows games, desktop software, and launcher ecosystem.
-- **DevLingo** — interactive coding Telegram Mini App.
 
 ## Tech Stack
 
