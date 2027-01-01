@@ -22,4 +22,4 @@ Indie developer building zero-dependency CLI tools for AI coding agents and clea
 
 ---
 
-<sub>Open to collaboration, code review, and thoughtful open-source contributions · [w1zlly.eu.org](https://w1zlly.eu.org)</sub>
+<sub>Open to collaboration, code review, and thoughtful open-source contributions · [w1zlly.vercel.app](https://w1zlly.vercel.app/en)</sub>
